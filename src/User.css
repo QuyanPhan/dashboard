@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+
+body {
+  background: #dfeaf5;
+  color: #333;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.top-bar {
+  padding: 16px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(to right, #63b3ff, #7fc9ff);
+  border-radius: 6px;
+}
+
+.dashboard-body {
+  display: flex;
+  gap: 10px;
+}
+
+.sidebar {
+  width: 220px;
+  min-height: calc(100vh - 82px);
+  padding: 12px;
+  border-radius: 6px;
+  background: linear-gradient(to bottom, #0c4ea3, #0b67c7);
+}
+
+.sidebar h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 6px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  color: #2563eb;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.section-box,
+.create-post-box,
+.posts-area {
+  padding: 15px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background: #f7f7f7;
+}
+
+.section-box h2,
+.create-post-box h2,
+.posts-area h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 20px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.id {
+  width: 70%;
+  margin: 0 auto 16px auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.user {
+  padding: 10px 14px;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.topic {
+  display: inline-block;
+  margin: 12px 0 8px 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.topic:hover {
+  opacity: 0.9;
+}
+
+.title {
+  padding: 6px 16px 12px 16px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.message {
+  width: 80%;
+  margin: 0 auto 14px auto;
+  color: #333;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.post-button,
+.edit-button,
+.delete-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2c7ad6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.post-button:hover,
+.edit-button:hover,
+.delete-button:hover {
+  opacity: 0.9;
+}
+
+.delete-button {
+  background: #888;
+}
